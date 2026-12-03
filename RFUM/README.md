@@ -9,6 +9,9 @@ A standalone companion for managing RandoForge installations, updates, backups a
 
 **Status · Private Windows development.** There is no public download. The workflows below have been exercised in private builds, with newer portability work still undergoing review.
 
+**Documentation revision:** 1.0 · **Last reviewed:** December 2, 2026  
+**Accepted private manager build at review:** v1.0.2 Candidate 2.
+
 ## What RFUM does
 
 **RandoForge Update Manager (RFUM)** helps you answer practical questions before a change to [RandoForge — Multiworld Studio](../RandoForge/README.md). Which installation are you about to update? What will change? Where is the recovery copy? What would restoring it bring back?
