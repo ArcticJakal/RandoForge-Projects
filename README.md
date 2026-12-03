@@ -8,6 +8,9 @@ Bringing randomizer preparation, multiworld management, gameplay, creative exper
 
 **Status · Private development.** The two applications have distinct responsibilities and are at different stages of development. Public downloads are not yet available.
 
+**Documentation revision:** 1.0 · **Last reviewed:** December 2, 2026  
+**Accepted private builds at review:** RF v0.7.8007 · RFUM v1.0.2 Candidate 2.
+
 ## Explore RandoForge
 
 ### RandoForge — Multiworld Studio
