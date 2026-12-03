@@ -9,6 +9,9 @@ A local-first workspace for preparing randomizers, organizing multiworlds and br
 
 **Status · Private development.** The card library and overlay are established parts of the project. World Manager is the current development focus. The six pillars below describe the direction of the studio.
 
+**Documentation revision:** 1.0 · **Last reviewed:** December 2, 2026  
+**Accepted private application build at review:** v0.7.8007.
+
 ## From Card Bridge to Multiworld Studio
 
 RandoForge began as **ArcticJakal Card Bridge**, a personal streaming tool built around a simple idea. When a meaningful item arrives in a randomizer, show a collectible-style card so the player and viewers can share the moment. The game event happens first. The card reacts to it and leaves game rules, rewards and progression under the control of the randomizer.
