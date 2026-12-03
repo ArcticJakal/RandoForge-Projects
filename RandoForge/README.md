@@ -39,17 +39,25 @@ Current World Manager work focuses on making it easier to identify the right pac
 | **Progress** | Build a useful record of runs, events and milestones, with clear information about what each record can establish. |
 | **Broadcast** | Present play through reactive cards, alerts and overlays, with room for timers, widgets and more live controls. |
 
-<!--
-FUTURE APPLICATION PREVIEWS — retain for later asset review.
-Confirm actual image files, sanitization, rights and build identity before uncommenting.
-
 ## Application previews
 
-**[Planned screenshot — Card Gallery and reactive-card preview from an identified private build, using artwork cleared for public display.]**
+These are historical screenshots from real private builds, not previews of a public release. The interface may have changed since these captures.
+
+![RandoForge Home screen with studio navigation and the World Manager Preview entry](../assets/screenshots/rando-forge-home-0.7.8004.png)
+
+*Historical application screenshot — RandoForge v0.7.8004, Home. The archived interface shows where the early World Manager preview appeared alongside the studio tools.*
 
 ![APWorld Catalog Review dialog showing the Jigsaw package, partial option coverage and raw YAML availability](../assets/screenshots/world-manager-catalog-review-0.7.8006.png)
 
 *Historical application screenshot — World Manager in RandoForge v0.7.8006 Testing. The catalog review shows partial static coverage for one package. The browser frame and local library details were removed.*
+
+![World Manager raw YAML editor with a synthetic draft and a formatting-only review result](../assets/screenshots/world-manager-yaml-review-0.7.8005.png)
+
+*Historical application screenshot — RandoForge v0.7.8005 Testing. Review of a comment-only change in a synthetic YAML draft. The editor reports parsed syntax, unknown compatibility and generator not run.*
+
+<!--
+FUTURE APPLICATION PREVIEWS — add verified current captures when ready.
+**[Planned screenshot — Card Gallery and reactive-card preview from an identified private build, using artwork cleared for public display.]**
 
 **[Planned screenshot — Current World Manager with synthetic test data and an identified build.]**
 -->

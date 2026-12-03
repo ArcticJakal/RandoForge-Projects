@@ -32,17 +32,25 @@ RFUM grew out of the update and backup tools used as ArcticJakal Card Bridge bec
 3. **Approve the operation and read the result.** RFUM records what was checked and the outcome. After an interruption or unclear result, verify the current installation and review its history before retrying.
 4. **Choose recovery by what needs to be restored.** An app problem and a dataset problem can call for different recovery scopes. The contents and compatibility of the selected recovery point determine which choices are available.
 
-<!--
-FUTURE APPLICATION PREVIEWS — retain for later asset review.
-Confirm actual image files, sanitization, rights and build identity before uncommenting.
+## Application previews
 
-## Application preview
+These are historical screenshots from real private builds, not previews of a public release. The interface may have changed since these captures.
 
-**[Future graphic — RFUM companion banner, pending artwork approval.]**
+![Update Manager Overview showing RFUM 1.0.2 and registered Primary and temporary Testing application versions](../assets/screenshots/rfum-1.0.2-candidate-2-overview.png)
+
+*Historical application screenshot — RFUM 1.0.2 Candidate 2, isolated Windows owner testing on November 28, 2026. Overview shows the manager and the two registered application versions. Local paths and verification time were obscured.*
+
+![Restore Preview showing Testing as source and target, with Application Only selected](../assets/screenshots/rfum-1.0.1-candidate-2-application-restore-preview.png)
+
+*Historical application screenshot — RFUM 1.0.1 Candidate 2, isolated Windows owner testing on November 27, 2026. The preview shows the selected application-only scope before confirmation. Local path and inventory details were obscured.*
 
 ![Update Manager History tab showing archive verification, restore and temporary Testing detachment results with local dates obscured](../assets/screenshots/rfum-1.0.2-candidate-2-history.png)
 
 *Historical application screenshot — RFUM 1.0.2 Candidate 2, Windows owner testing on November 28, 2026. Cropped to History. Local paths, recovery identifiers and timestamps were removed.*
+
+<!--
+FUTURE APPLICATION PREVIEWS — add verified current captures when ready.
+**[Future graphic — RFUM companion banner, pending artwork approval.]**
 
 **[Planned screenshot — RFUM Overview and recovery preview from an identified build, using synthetic data and showing the recovery scope before confirmation.]**
 -->
