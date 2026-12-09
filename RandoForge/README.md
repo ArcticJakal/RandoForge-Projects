@@ -14,7 +14,7 @@ A local-first workspace for preparing randomizers, organizing multiworlds and br
 
 ## From Card Bridge to Multiworld Studio
 
-RandoForge began as **ArcticJakal Card Bridge**, a personal streaming tool built around a simple idea. When a meaningful item arrives in a randomizer, show a collectible-style card so the player and viewers can share the moment. The game event happens first. The card reacts to it and leaves game rules, rewards and progression under the control of the randomizer.
+As a gamer, randomizer enthusiast and content creator, I originally created **ArcticJakal Card Bridge** as a personal alert system. Collectible-style cards brought more style and fun to Archipelago checks and item collection, with the option to display them on stream.
 
 Planning a multiworld exposed another set of problems. Games and APWorld versions, player settings, reusable YAML files, trackers, and stream assets each have their own tools and places to live. RandoForge grew into a studio that can bring those workflows together while letting players keep the tools they already use. Card and broadcast workflows remain useful on their own.
 
