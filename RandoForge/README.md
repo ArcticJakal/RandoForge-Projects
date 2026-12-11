@@ -5,27 +5,27 @@
 <!-- FUTURE ASSET: RandoForge — Multiworld Studio product banner. Add approved artwork only; suggested location: ../assets/branding/. -->
 
 **Created by ArcticJakal**  
-A local-first workspace for preparing randomizers, organizing multiworlds and bringing play to the stream.
+RandoForge aims to make randomizers and multiworlds easier to discover, prepare and enjoy while preserving user control and the independence of existing community tools.
 
-**Status · Private development.** The card library and overlay are established parts of the project. World Manager is the current development focus. The six pillars below describe the direction of the studio.
+**Status:** RandoForge is in private development, with established creative presentation tools and ongoing development of randomizer and multiworld management capabilities. The six pillars below represent our long-term vision.
 
-**Documentation revision:** 1.0 · **Last reviewed:** December 2, 2026  
+**Documentation revision:** 1.1 (review candidate) · **Capability evidence last reviewed:** December 2, 2026  
 **Accepted private application build at review:** v0.7.8007.
 
-## From Card Bridge to Multiworld Studio
+## From a personal project to a gaming studio
 
-As a gamer, randomizer enthusiast and content creator, I originally created **ArcticJakal Card Bridge** as a personal alert system. Collectible-style cards brought more style and fun to Archipelago checks and item collection, with the option to display them on stream.
+RandoForge began as a personal project driven by my passion for gaming, randomizers and creative presentation. What started as customizable gameplay alerts for Archipelago gradually evolved into a broader workspace designed to simplify the gaming experience.
 
-Planning a multiworld exposed another set of problems. Games and APWorld versions, player settings, reusable YAML files, trackers, and stream assets each have their own tools and places to live. RandoForge grew into a studio that can bring those workflows together while letting players keep the tools they already use. Card and broadcast workflows remain useful on their own.
+Planning a multiworld exposed another set of problems. Games and APWorld versions, player settings, reusable YAML files, trackers, and stream assets each have their own tools and places to live. RandoForge grew into a studio that can bring those workflows together while letting players keep the tools they already use.
 
-[Archipelago](https://archipelago.gg/) is the first ecosystem RandoForge is being built around. An APWorld is a package for a game or implementation in that ecosystem. A player can use World Manager to organize local packages and configurations or use the card tools for a stream. The broader design leaves room for other randomizers and ways to play over time.
+[Archipelago](https://archipelago.gg/) is the first ecosystem RandoForge is being built around. An APWorld is a package for a game or implementation in that ecosystem. Players can choose the features that suit their needs, whether organizing multiworlds, managing configurations, customizing gameplay alerts or presenting their experiences on stream. The broader design leaves room for other randomizers and ways to play over time.
 
 ## What the private builds do today
 
 | Area | Scope demonstrated so far |
 | --- | --- |
-| **Card library and gallery** | Browse, organize and map artwork to events. Gallery behavior has been smoke-tested on Windows. Import review, drafts and optional local OCR have source and regression-test coverage. |
-| **Reactive cards and overlays** | Preview and queue cards and present them through a browser overlay designed for OBS Studio. Earlier Card Bridge use demonstrated OBS display. Recent private-build checks cover presentation and session workflows within a narrower test scope. |
+| **Alert art** | Browse, organize and associate artwork with supported gameplay events using the Card Library and Gallery. Gallery behavior has been smoke-tested on Windows. Import review, drafts and optional local OCR have source and regression-test coverage. |
+| **Custom gameplay notifications** | Preview and queue customizable visual alerts, with optional presentation through an OBS Studio-compatible browser overlay. Earlier Card Bridge use demonstrated OBS display. Recent private-build checks cover presentation and session workflows within a narrower test scope. |
 | **World Manager preview** | Organize local APWorlds, profiles, original YAMLs and saved revisions. Selected Windows workflows have exercised package search, YAML naming and review, exports and saved multiworld player rosters with readiness checks. Catalog coverage varies by game and package. Some configurations need raw YAML. |
 | **[RandoForge Update Manager](../RFUM/README.md)** | The separately versioned companion manages updates and recovery. Targeted Windows checks in disposable installations have exercised parts of installation, recovery and temporary test-environment management. |
 
@@ -40,7 +40,7 @@ Current World Manager work focuses on making it easier to identify the right pac
 | **Create** | Check readiness, stage generation and retain the settings and outputs needed to understand or reproduce a seed. |
 | **Play** | Organize a session and bring together compatible clients, trackers and launch tools as support is verified. |
 | **Progress** | Build a useful record of runs, events and milestones, with clear information about what each record can establish. |
-| **Broadcast** | Present play through reactive cards, alerts and overlays, with room for timers, widgets and more live controls. |
+| **Broadcast** | Personalize gameplay and broadcasts through customizable alerts, overlays and future presentation tools. |
 
 ## Application previews
 
