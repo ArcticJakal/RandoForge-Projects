@@ -1,22 +1,22 @@
 # RandoForge Update Manager
 
-[← Ecosystem overview](../README.md) · [RandoForge — Multiworld Studio](../RandoForge/README.md)
+[← Ecosystem overview](../README.md) · [RandoForge](../RandoForge/README.md)
 
 <!-- FUTURE ASSET: RFUM companion banner. Add approved artwork only; suggested location: ../assets/branding/. -->
 
 **Created by ArcticJakal**  
-A standalone companion for managing RandoForge installations, updates, backups and recovery.
+A standalone companion for managing installations, updates, data protection and recovery, helping users protect their investment in RandoForge.
 
 **Status · Private Windows development.** There is no public download. The workflows below have been exercised in private builds, with newer portability work still undergoing review.
 
-**Documentation revision:** 1.0 · **Last reviewed:** December 2, 2026  
+**Documentation revision:** 1.1 (review candidate) · **Capability evidence last reviewed:** December 2, 2026  
 **Accepted private manager build at review:** v1.0.2 Candidate 2.
 
 ## What RFUM does
 
-**RandoForge Update Manager (RFUM)** helps you answer practical questions before a change to [RandoForge — Multiworld Studio](../RandoForge/README.md). Which installation are you about to update? What will change? Where is the recovery copy? What would restoring it bring back?
+**RandoForge Update Manager (RFUM)** helps you answer practical questions before a change to [RandoForge](../RandoForge/README.md). Which installation are you about to update? What will change? Where is the recovery copy? What would restoring it bring back?
 
-RFUM grew out of the update and backup tools used as ArcticJakal Card Bridge became RandoForge. As the studio began holding more artwork, settings and multiworld records, it became important to manage the application and its data separately. RFUM has its own version and compatibility records. RandoForge remains the studio where you prepare multiworlds, organize cards and work with overlays.
+As RandoForge evolved from a personal gameplay alert system into a broader gaming workspace, its growing libraries, configurations and multiworld records created a greater need for reliable updates, backups and recovery. RFUM developed alongside RandoForge to address those needs. RFUM has its own version and compatibility records. RandoForge focuses on preparing, organizing and enhancing gaming experiences, while RFUM focuses on application maintenance, data protection and continuity.
 
 ## What has been exercised
 
@@ -80,4 +80,4 @@ RFUM is created by **ArcticJakal** as a companion to **RandoForge — Multiworld
 
 ---
 
-[← Back to RandoForge Ecosystem](../README.md) · [Explore RandoForge — Multiworld Studio](../RandoForge/README.md)
+[← Back to RandoForge Ecosystem](../README.md) · [Explore RandoForge](../RandoForge/README.md)
