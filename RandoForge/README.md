@@ -9,7 +9,7 @@ RandoForge aims to make randomizers and multiworlds easier to discover, prepare 
 
 **Status:** RandoForge is in private development, with established creative presentation tools and ongoing development of randomizer and multiworld management capabilities. The six pillars below represent our long-term vision.
 
-**Documentation revision:** 1.1 (review candidate) · **Capability evidence last reviewed:** December 2, 2026  
+**Documentation revision:** 1.1 · **Capability evidence last reviewed:** December 2, 2026  
 **Accepted private application build at review:** v0.7.8007.
 
 ## From a personal project to a gaming studio

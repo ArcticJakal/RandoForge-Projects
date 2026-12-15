@@ -9,7 +9,7 @@ A standalone companion for managing installations, updates, data protection and 
 
 **Status · Private Windows development.** There is no public download. The workflows below have been exercised in private builds, with newer portability work still undergoing review.
 
-**Documentation revision:** 1.1 (review candidate) · **Capability evidence last reviewed:** December 2, 2026  
+**Documentation revision:** 1.1 · **Capability evidence last reviewed:** December 2, 2026  
 **Accepted private manager build at review:** v1.0.2 Candidate 2.
 
 ## What RFUM does

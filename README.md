@@ -15,7 +15,7 @@ Bringing randomizer preparation, multiworld management, gameplay, creative exper
 
 ### RandoForge — Multiworld Studio
 
-A local-first workspace for preparing randomizers, organizing multiworlds and bringing play to the stream. Its long-term direction spans discovery, configuration, creation, play, progress and broadcast.
+An independent gaming workspace bringing randomizer preparation, multiworld management, gameplay progression and creative presentation together. Its long-term direction spans discovery, configuration, creation, play, progress and broadcast.
 
 [Explore Multiworld Studio →](RandoForge/README.md)
 
@@ -31,7 +31,7 @@ An independently versioned companion focused on installation management, updates
 
 Built around usability, user control, data preservation, transparency and continuous improvement. AI substantially assists development; ArcticJakal directs the vision, evaluates usability, tests workflows and makes release decisions.
 
-RandoForge is an independent project built around the [Archipelago](https://archipelago.gg/) ecosystem first, with room for other randomizers over time. Third-party tools, data and artwork retain their own credit and licensing requirements.
+RandoForge is an independent project built around the [Archipelago](https://archipelago.gg/) ecosystem first, with room for other randomizers over time. Third-party tools, data and artwork retain their own credit and licensing requirements. RandoForge aims to make existing community tools easier to discover and use together while respecting their developers, independence and licensing requirements.
 
 ## Contact and availability
 
